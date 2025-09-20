@@ -1,0 +1,222 @@
+
+:root{
+  --red: #e63946;
+  --dark: #0f1724;
+  --muted: #767a83;
+  --card: #ffffffcc;
+  --glass: rgba(255,255,255,0.06);
+  --bg: linear-gradient(180deg,#f1f5f7 0%, #e2e5e8 100%);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.btn {background:var(--red);color:#fff;padding:0.8rem 1.5rem;border:none;border-radius:8px;font-size:1rem;cursor:pointer;transition:transform .3s;}
+.btn:hover {transform:scale(1.05);}
+.landing {display:flex;flex-direction:column;justify-content:center;align-items:center;height:80vh;text-align:center;}
+
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--dark)}
+
+/* header */
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 34px}
+.brand{display:flex;gap:12px;align-items:center}
+.logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  overflow: hidden; /* keeps corners rounded */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-image: url("../images/logo.jpeg");
+  background-size: cover;     /* ensures it fills the box */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat;
+}
+
+/* .logo img{
+  width: 100%;
+  height: 100%;
+} */
+.site-title{font-weight:800}
+.site-sub{color:var(--muted);font-size:13px}
+
+/* nav */
+.navlinks{display:flex;gap:12px;align-items:center}
+.navlinks a{color:var(--dark);text-decoration:none;font-weight:600;padding:6px 8px;border-radius:6px}
+.navlinks a:hover{background:#fff;border:1px solid #eee}
+
+/* cta */
+.cta{background:var(--red);color:#fff;padding:10px 14px;border-radius:9px;border:0;cursor:pointer}
+
+/* hero */
+.container{max-width:1100px;margin:24px auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start;padding:22px 0}
+.hero-left h1{font-size:38px;margin:0}
+.slogan{color:var(--muted);font-weight:600;margin:8px 0 18px}
+
+/* cards */
+/* .card{background:var(--card);padding:5px;border-radius:5px;box-shadow:0 5px 10px rgba(15,23,36,0.04)}*/
+.card {
+  background: var(--card);
+  padding: 0; /* Removed padding if you want no internal space */
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(15, 23, 36, 0.1); /* Lighter and smaller shadow */
+}
+
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-top:14px}
+
+/* forms */
+.form label{display:block;font-weight:700;margin:10px 0 6px}
+.form input,.form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ee}
+
+/* plans */
+.plans{display:flex;flex-wrap:wrap;gap:16px}
+.plan{background:#fff;border-radius:12px;padding:16px;box-shadow:0 8px 20px rgba(2,6,23,0.04);flex:1;min-width:220px}
+
+/* testimonials */
+.testimonial{background:linear-gradient(180deg,#fff 0,#ece9e9 100%);padding:14px;border-radius:10px}
+
+/* footer */
+.footer{padding:20px 34px;background:#0b1220;color:#dbeafe;margin-top:28px;border-top-left-radius:12px;border-top-right-radius:12px}
+.footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+/* small screens */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .navlinks{display:none}
+  .header{padding:12px}
+  .logo{width:46px;height:46px}
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+.landing {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background-image: url("../images/bg.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: rgb(199, 192, 192);
+  text-align: center;
+  z-index: 1;
+}
+
+.landing::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  background: rgba(0,0,0,0.4); /* dark overlay */
+  z-index: -1; /* put behind content */
+}
+
+
+.landing h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7); /* Better visibility */
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 1.2rem;
+  background-color: #ff6600;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #e65c00;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.center-box {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.cta {
+  opacity: 1;
+  padding: 10px 20px;
+  background: red;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+
+ .box {
+      max-width: 650px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .question {
+      margin: 20px 0;
+    }
+
+    h3 {
+      color: #444;
+      margin-bottom: 10px;
+    }
+
+    label {
+      display: block;
+      margin: 6px 0;
+      padding: 10px;
+      background: #f3f4f6;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    label:hover {
+      background: #e5e7eb;
+    }
+
+    .btn {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #ef233c;
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #d90429;
+    }

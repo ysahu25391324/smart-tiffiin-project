@@ -1,0 +1,19 @@
+{
+  "plans": [
+    {
+      "name": "Daily Plan",
+      "price": "240/day",
+      "desc": "2 meals \u2022 One extra roti \u2022 Flexible timing (demo)"
+    },
+    {
+      "name": "Weekly Plan",
+      "price": "1680/week",
+      "desc": "16 meals \u2022 Saturday ice-cream free (demo)"
+    },
+    {
+      "name": "Monthly Plan",
+      "price": "3600/month",
+      "desc": "64 meals \u2022 10%-15% discount \u2022 Lottery & offers (demo)"
+    }
+  ]
+}

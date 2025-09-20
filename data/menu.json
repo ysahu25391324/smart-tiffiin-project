@@ -1,0 +1,67 @@
+{
+  "week": [
+    {
+      "day": "Monday",
+      "items": [
+        "Breakfast:Handvo + Green chutney + Masala chai",
+        "Lunch:Rotli,Bhinda nu shaak,Dal,Steamed rice,Salad,Chaas",
+        "Snack(4PM):Poha + Roasted peanuts",
+        "Dinner:Bajra rotla,Ringan bharta,Garlic chutney,Chaas"
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "items": [
+        "Breakfast:Thepla + Dahi + Pickle",
+        "Lunch:Rotli,Aloo-methi shaak,Gujarati Kadhi,Khichdi,Salad,Chaas",
+        "Snack:Sprouts bhel(moong,chana,onion,tomato,lemon)",
+        "Dinner:Jower rotla,Tindora nu shaak,Rice,Chaas"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "items": [
+        "Breakfast:Dhokla + Green chutney + Tea",
+        "Lunch:Rotli,Dudhi chana dal shaak,Tuver dal,Steamed rice,Salad,Chaas",
+        "Snack:Muthiya(bajra or methi) + Green chutney",
+        "Dinner:Bajri rotla,Sev tameta nu shaak,Garlic chutney,Chaas"
+      ]
+    },
+    {
+      "day": "Thursday",
+      "items": [
+        "Breakfast:Upma + Coconut chutney",
+        "Lunch:Rotli,Valor bataka nu shaak,Gujarati dal,Jeera rice,Salad,Chaas",
+        "Snack:Khakhra + Tea",
+        "Dinner:Jowar rotla,Cabbage-mattar shaak,Dal,Rice,Chaas"
+      ]
+    },
+    {
+      "day": "Friday",
+      "items": [
+        "Breakfast:Thepla(methi) + Curd",
+        "Lunch:Rotli,Turia patra nu shaak,Gujarati kadhi,Khichdi,Salad,Chaas",
+        "Snack:Roasted makhana + Lemon water",
+        "Dinner:Bajri rotla,Lasaniya bataka,Onion salad,Chaas"
+      ]
+    },
+    {
+      "day": "Saturday",
+      "items": [
+        "Breakfast:Idada(Khatta dhokla) + Green chutney",
+        "Lunch:Rotli,Mix veg shaak(beans,peas,carrots),Dal,Rice,Salad,Chaas",
+        "Snack:Sev-mamra(light farsan) + Tea",
+        "Dinner:Jowar rotla,Bharela ringan(stuffed brinjal),Dal,Rice,Chaas"
+      ]
+    },
+    {
+      "day": "Sunday(Special)",
+      "items": [
+        "Breakfast:Fafda + Jalebi(light portion) + Tea",
+        "Lunch:Puri,Bataka nu shaak,Gujarati dal,Rice,Salad,Chaas,Mohanthal(sweet)",
+        "Snack:Dabeli(homemade,less oil)",
+        "Dinner:Bajra rotla,Green garalic-potato shaak,Khichdi,Kadhi,Chaas"
+      ]
+    }
+  ]
+}
